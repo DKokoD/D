@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-ai-playground-4601d",
+          "appId": "1:223581809709:android:77c23c91241f441683dca4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "flutter-ai-playground-4601d",
+          "configurations": {
+            "android": "1:223581809709:android:77c23c91241f441683dca4",
+            "ios": "1:223581809709:ios:5bec86699e1c3ff283dca4",
+            "macos": "1:223581809709:ios:5bec86699e1c3ff283dca4",
+            "web": "1:223581809709:web:1e2f07d2cda3acd883dca4",
+            "windows": "1:223581809709:web:080131806cec763f83dca4"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "church-koko",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

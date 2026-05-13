@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223581809709",
+    "project_id": "flutter-ai-playground-4601d",
+    "storage_bucket": "flutter-ai-playground-4601d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223581809709:android:77c23c91241f441683dca4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmcsKGgg2oeTIMwdQVtoVFQJLuHiJ0tHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
